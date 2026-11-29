@@ -9,5 +9,10 @@ def string_to_char_dict(string):
   >>> string_to_char_dict("abaaaab")
   {'a': 5, 'b': 2}
   """
-  letters={'a':1,'b':1,'c':1}
-  letters.keys(string_to_char_dict(len(letters)))
+  char_counts={}
+  for char in string:
+    if char in char_counts:
+      char_counts[char]+=1
+    else:
+      char_counts[char]=1
+    return char_counts
