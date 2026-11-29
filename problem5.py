@@ -10,4 +10,18 @@ def key_value_swap(dictionary):
   {1: ['a','b'], 4: 'c'}
   ## keys cannot be identical (but values can) so when we swap in this case we'll have to be extra careful
   """
-  ## add to this
+
+new_dict={}
+for key in dictionary:
+  value=dictionary[key]
+
+if value in new_dict:
+  if type(new_dict[value])==list:
+    new_dict[value].append(key)
+  else:
+    new_dict[value]=[new_dict[value],key]
+else:
+  new_dict[value]=key
+
+return new_dict
+
