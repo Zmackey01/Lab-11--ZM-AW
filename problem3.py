@@ -9,4 +9,10 @@ def is_permutation(string1, string2):
   >>> is_permutation("abc", "cbd")
   False
   """
-  ## here as well
+dict1=string_to_char_dict(string1)
+dict2=string_to_char_dict(string2)
+
+if dict1==dict2:
+  return True
+else:
+  return False
